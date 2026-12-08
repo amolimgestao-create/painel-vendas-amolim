@@ -1,114 +1,4 @@
 {
-  "2026-06": [
-    {
-      "id": "industria",
-      "nomeExibicao": "Indústria",
-      "regiao": 0,
-      "temLeads": false,
-      "carteira": {
-        "apiNome": "REGIAO 0 CARTEIRA",
-        "meta": 0,
-        "superMeta": 0,
-        "metaAmolim": 0
-      },
-      "leads": {
-        "apiNome": "",
-        "meta": 0,
-        "superMeta": 0,
-        "metaAmolim": 0
-      }
-    },
-    {
-      "id": "natalia",
-      "nomeExibicao": "Natalia",
-      "regiao": 1,
-      "temLeads": true,
-      "carteira": {
-        "apiNome": "REGIAO 1 CARTEIRA",
-        "meta": 120512,
-        "superMeta": 126537.6,
-        "metaAmolim": 133497.17
-      },
-      "leads": {
-        "apiNome": "REGIAO 1 LEADS",
-        "meta": 7500,
-        "superMeta": 7875,
-        "metaAmolim": 8308.13
-      }
-    },
-    {
-      "id": "debora",
-      "nomeExibicao": "Débora",
-      "regiao": 2,
-      "temLeads": true,
-      "carteira": {
-        "apiNome": "REGIAO 2 CARTEIRA",
-        "meta": 6300,
-        "superMeta": 6615,
-        "metaAmolim": 6978.83
-      },
-      "leads": {
-        "apiNome": "REGIAO 2 LEADS",
-        "meta": 15000,
-        "superMeta": 15750,
-        "metaAmolim": 16616.25
-      }
-    },
-    {
-      "id": "kelly",
-      "nomeExibicao": "Kelly",
-      "regiao": 3,
-      "temLeads": true,
-      "carteira": {
-        "apiNome": "REGIAO 3 CARTEIRA",
-        "meta": 128270,
-        "superMeta": 134683.5,
-        "metaAmolim": 142091.09
-      },
-      "leads": {
-        "apiNome": "REGIAO 3 LEADS",
-        "meta": 7500,
-        "superMeta": 7875,
-        "metaAmolim": 8308.13
-      }
-    },
-    {
-      "id": "evellyn",
-      "nomeExibicao": "Evellyn",
-      "regiao": 4,
-      "temLeads": false,
-      "carteira": {
-        "apiNome": "REGIAO 4 CARTEIRA",
-        "meta": 6300,
-        "superMeta": 6615,
-        "metaAmolim": 6978.83
-      },
-      "leads": {
-        "apiNome": "",
-        "meta": 0,
-        "superMeta": 0,
-        "metaAmolim": 0
-      }
-    },
-    {
-      "id": "teste",
-      "nomeExibicao": "Teste",
-      "regiao": 5,
-      "temLeads": false,
-      "carteira": {
-        "apiNome": "REGIAO 5 CARTEIRA",
-        "meta": 0,
-        "superMeta": 0,
-        "metaAmolim": 0
-      },
-      "leads": {
-        "apiNome": "",
-        "meta": 0,
-        "superMeta": 0,
-        "metaAmolim": 0
-      }
-    }
-  ],
   "2026-07": [
     {
       "id": "industria",
@@ -476,6 +366,80 @@
         "meta": 7500,
         "superMeta": 7875,
         "metaAmolim": 8308.13
+      }
+    }
+  ],
+  "2026-12": [
+    {
+      "id": "industria",
+      "nomeExibicao": "Indústria",
+      "regiao": 0,
+      "temLeads": false,
+      "carteira": {
+        "apiNome": "REGIAO 0 CARTEIRA",
+        "meta": 52000,
+        "superMeta": 54000,
+        "metaAmolim": 57603
+      },
+      "leads": {
+        "apiNome": "",
+        "meta": 0,
+        "superMeta": 0,
+        "metaAmolim": 0
+      }
+    },
+    {
+      "id": "natalia",
+      "nomeExibicao": "Natalia",
+      "regiao": 1,
+      "temLeads": true,
+      "carteira": {
+        "apiNome": "REGIAO 1 CARTEIRA",
+        "meta": 102000,
+        "superMeta": 107000,
+        "metaAmolim": 112990.5
+      },
+      "leads": {
+        "apiNome": "REGIAO 1 LEADS",
+        "meta": 3000,
+        "superMeta": 3150,
+        "metaAmolim": 3323.25
+      }
+    },
+    {
+      "id": "debora",
+      "nomeExibicao": "Débora",
+      "regiao": 2,
+      "temLeads": true,
+      "carteira": {
+        "apiNome": "REGIAO 2 CARTEIRA",
+        "meta": 46000,
+        "superMeta": 48300,
+        "metaAmolim": 50956.5
+      },
+      "leads": {
+        "apiNome": "REGIAO 2 LEADS",
+        "meta": 4000,
+        "superMeta": 4200,
+        "metaAmolim": 4431
+      }
+    },
+    {
+      "id": "kelly",
+      "nomeExibicao": "Kelly",
+      "regiao": 3,
+      "temLeads": true,
+      "carteira": {
+        "apiNome": "REGIAO 3 CARTEIRA",
+        "meta": 107000,
+        "superMeta": 112350,
+        "metaAmolim": 118529.25
+      },
+      "leads": {
+        "apiNome": "REGIAO 3 LEADS",
+        "meta": 3000,
+        "superMeta": 3150,
+        "metaAmolim": 3323.25
       }
     }
   ]
